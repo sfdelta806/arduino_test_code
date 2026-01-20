@@ -1,0 +1,7 @@
+Quantity 	  	Component name
+1 	× 	DC Motor 12VDC motor
+1 	× 	ATTiny85 Microprocessors, MicrocontMrollers, DSPs / ARM, RISC-Based MicrocontrollersMain
+1 	× 	INA199 Power Management ICs / Power Supply Support
+1 	× 	Foot pedal Control input
+1 	× 	Trim Pot Threshold input for skein firmness
+1 	× 	Custom Hook Aaaaarr! Me Hook!
